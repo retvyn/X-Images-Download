@@ -1,0 +1,46 @@
+{
+  "__typename": "Tweet",
+  "id_str": "1890123456789012348",
+  "text": "Syndication video and gif",
+  "user": {
+    "name": "Creator",
+    "screen_name": "creator"
+  },
+  "mediaDetails": [
+    {
+      "type": "video",
+      "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1890123456789012348/img/t.jpg",
+      "original_info": {
+        "width": 1280,
+        "height": 720
+      },
+      "video_info": {
+        "duration_millis": 9500,
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/pl/1890123456789012348.m3u8"
+          },
+          {
+            "bitrate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1890123456789012348/pu/vid/1280x720/hd.mp4"
+          }
+        ]
+      }
+    },
+    {
+      "type": "animated_gif",
+      "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/SYNGIF01.jpg",
+      "video_info": {
+        "variants": [
+          {
+            "bitrate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/SYNGIF01.mp4"
+          }
+        ]
+      }
+    }
+  ]
+}

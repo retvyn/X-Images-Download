@@ -1,0 +1,76 @@
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - bodyclose
+    - copyloopvar
+    - depguard
+    - errcheck
+    - errorlint
+    - exhaustive
+    - forbidigo
+    - gocritic
+    - gosec
+    - govet
+    - ineffassign
+    - misspell
+    - nilerr
+    - noctx
+    - staticcheck
+    - unparam
+    - unused
+  settings:
+    depguard:
+      rules:
+        zero_third_party:
+          list-mode: strict
+          files:
+            - "$all"
+          allow:
+            - $gostd
+            - x-images-download/internal
+        leaf_packages:
+          list-mode: strict
+          files:
+            - "**/internal/models/**/*.go"
+            - "**/internal/config/**/*.go"
+            - "**/internal/telegram/**/*.go"
+            - "**/internal/netguard/**/*.go"
+          allow:
+            - $gostd
+        core_workers:
+          list-mode: strict
+          files:
+            - "**/internal/extractor/**/*.go"
+            - "**/internal/downloader/**/*.go"
+          allow:
+            - $gostd
+            - x-images-download/internal/models
+            - x-images-download/internal/netguard
+    exhaustive:
+      default-signifies-exhaustive: true
+    forbidigo:
+      analyze-types: true
+      forbid:
+        - pattern: '^http\.(DefaultClient|DefaultTransport|Get|Head|Post|PostForm)$'
+          msg: "use explicitly configured http.Client with netguard transport instead of net/http globals"
+    gosec:
+      excludes:
+        - G101
+        - G204
+        - G301
+        - G302
+        - G304
+        - G306
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters:
+          - bodyclose
+          - forbidigo
+          - noctx
+
+formatters:
+  enable:
+    - gofmt

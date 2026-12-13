@@ -1,0 +1,36 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "id": "1890123456789012346",
+    "text": "60fps demo clip",
+    "media": {
+      "all": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/1890123456789012346/pu/vid/640x360/mid.mp4",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1890123456789012346/pu/img/thumb.jpg",
+          "duration": "18.75",
+          "width": 1920,
+          "height": 1080,
+          "variants": [
+            {
+              "content_type": "application/x-mpegURL",
+              "url": "https://video.twimg.com/ext_tw_video/1890123456789012346/pl/master.m3u8"
+            },
+            {
+              "bitrate": 832000,
+              "content_type": "video/mp4",
+              "url": "https://video.twimg.com/ext_tw_video/1890123456789012346/pu/vid/640x360/mid.mp4"
+            },
+            {
+              "bitrate": "6320000",
+              "content_type": "video/mp4; codecs=\"avc1.640028\"",
+              "url": "https://video.twimg.com/ext_tw_video/1890123456789012346/pu/vid/1920x1080/hd.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

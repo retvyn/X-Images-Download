@@ -1,0 +1,16 @@
+services:
+  x-images-download:
+    image: ghcr.io/retvyn/x-images-download:latest
+    container_name: x-images-download
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    env_file:
+      - .env
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=256m,mode=1777

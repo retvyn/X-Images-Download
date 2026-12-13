@@ -1,0 +1,7 @@
+/x-images-download
+bin/
+dist/
+*.test
+*.out
+.env
+.DS_Store

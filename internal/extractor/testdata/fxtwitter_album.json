@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "message": "OK",
+  "tweet": {
+    "id": "1890123456789012345",
+    "url": "https://x.com/artist/status/1890123456789012345",
+    "text": "Four seasonal sketches",
+    "author": {
+      "name": "Artist",
+      "screen_name": "artist"
+    },
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/SEASON01.jpg",
+          "width": 2048,
+          "height": 1536,
+          "altText": "Spring"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/SEASON02.png",
+          "width": "1920",
+          "height": "1080"
+        }
+      ]
+    }
+  }
+}
